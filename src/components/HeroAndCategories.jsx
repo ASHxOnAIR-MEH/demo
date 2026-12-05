@@ -2,12 +2,12 @@ import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   ArrowRight,
-  ChevronLeft,
-  ChevronRight,
+  CaretLeft,
+  CaretRight,
   Truck,
-  RefreshCw,
-  Banknote,
-} from "lucide-react";
+  ArrowsClockwise,
+  Money,
+} from "@phosphor-icons/react";
 import brandConfig from "../config/brandConfig";
 import { HERO_SLIDES } from "../data/seedData";
 
@@ -137,7 +137,7 @@ export default function HeroAndCategories({ onSelectCategory }) {
             className="hidden sm:flex absolute left-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/40 hover:bg-black/70 items-center justify-center text-white transition-colors cursor-pointer"
             aria-label="Previous slide"
           >
-            <ChevronLeft className="w-5 h-5" />
+            <CaretLeft className="w-5 h-5" />
           </button>
           <button
             onClick={() =>
@@ -146,7 +146,7 @@ export default function HeroAndCategories({ onSelectCategory }) {
             className="hidden sm:flex absolute right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/40 hover:bg-black/70 items-center justify-center text-white transition-colors cursor-pointer"
             aria-label="Next slide"
           >
-            <ChevronRight className="w-5 h-5" />
+            <CaretRight className="w-5 h-5" />
           </button>
         </div>
 
@@ -154,7 +154,7 @@ export default function HeroAndCategories({ onSelectCategory }) {
         <div className="bg-[#1A1A1A] border-t border-white/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 grid grid-cols-1 sm:grid-cols-3 gap-2 text-center text-xs sm:text-sm text-neutral-200">
             <div className="flex items-center justify-center gap-2">
-              <Banknote className="w-4 h-4 text-[#B8731E]" />
+              <Money className="w-4 h-4 text-[#B8731E]" />
               <span>Cash on Delivery Available</span>
             </div>
             <div className="flex items-center justify-center gap-2">
@@ -162,7 +162,7 @@ export default function HeroAndCategories({ onSelectCategory }) {
               <span>Fast Pan-India Delivery (Free above ₹{brandConfig.freeShippingThresholdInr})</span>
             </div>
             <div className="flex items-center justify-center gap-2">
-              <RefreshCw className="w-4 h-4 text-[#B8731E]" />
+              <ArrowsClockwise className="w-4 h-4 text-[#B8731E]" />
               <span>7-Day Easy Size Exchange</span>
             </div>
           </div>

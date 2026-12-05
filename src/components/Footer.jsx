@@ -1,5 +1,14 @@
 import React from "react";
-import { MapPin, Clock, Phone, Mail, MessageCircle, ExternalLink } from "lucide-react";
+import {
+  MapPin,
+  Clock,
+  Phone,
+  EnvelopeSimple,
+  WhatsappLogo,
+  InstagramLogo,
+  FacebookLogo,
+  ArrowSquareOut,
+} from "@phosphor-icons/react";
 import brandConfig from "../config/brandConfig";
 
 const PAYMENT_BADGES = [
@@ -51,11 +60,7 @@ export default function Footer({ onSelectCategory }) {
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/8 hover:bg-white/15 text-xs font-medium text-white transition-colors"
                 title={brandConfig.contact.instagramHandle}
               >
-                <svg className="w-3.5 h-3.5 text-[#F3D19E]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
-                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
-                </svg>
+                <InstagramLogo className="w-3.5 h-3.5 text-[#F3D19E]" />
                 YOUR INSTAGRAM
               </a>
               <a
@@ -64,7 +69,7 @@ export default function Footer({ onSelectCategory }) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/8 hover:bg-white/15 text-xs font-medium text-white transition-colors"
               >
-                <MessageCircle className="w-3.5 h-3.5 text-[#4ADE80]" />
+                <WhatsappLogo weight="fill" className="w-3.5 h-3.5 text-[#4ADE80]" />
                 YOUR WHATSAPP
               </a>
               <a
@@ -73,9 +78,7 @@ export default function Footer({ onSelectCategory }) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/8 hover:bg-white/15 text-xs font-medium text-white transition-colors"
               >
-                <svg className="w-3.5 h-3.5 text-blue-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
-                </svg>
+                <FacebookLogo className="w-3.5 h-3.5 text-blue-400" />
                 {brandConfig.contact.facebookLabel}
               </a>
             </div>
@@ -142,7 +145,7 @@ export default function Footer({ onSelectCategory }) {
                   style={{ backgroundColor: "var(--brand-primary)" }}
                 >
                   {brandConfig.googleMap.buttonText} / Get Directions
-                  <ExternalLink className="w-3 h-3" />
+                  <ArrowSquareOut className="w-3 h-3" />
                 </a>
               </div>
             </div>
@@ -162,7 +165,7 @@ export default function Footer({ onSelectCategory }) {
                 </span>
               </div>
               <div className="flex items-center gap-2">
-                <Mail className="w-3.5 h-3.5 shrink-0 text-[#B8731E]" />
+                <EnvelopeSimple className="w-3.5 h-3.5 shrink-0 text-[#B8731E]" />
                 <span>{brandConfig.contact.email}</span>
               </div>
             </div>

@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from "react";
-import { SlidersHorizontal, X, RotateCcw } from "lucide-react";
+import { SlidersHorizontal, X, ArrowCounterClockwise } from "@phosphor-icons/react";
 import ProductCard, { ProductSkeleton } from "./ProductCard";
 
 const ALL_CATEGORIES = ["Men", "Female", "Kids", "New Launch"];
@@ -166,7 +166,7 @@ export default function CatalogSection({
           className="inline-flex items-center gap-1 text-xs font-semibold hover:underline cursor-pointer"
           style={{ color: "var(--brand-primary)" }}
         >
-          <RotateCcw className="w-3 h-3" />
+          <ArrowCounterClockwise className="w-3 h-3" />
           Clear All
         </button>
       </div>

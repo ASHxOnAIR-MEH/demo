@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { X, Star, ShoppingBag, Zap, Heart } from "lucide-react";
+import { X, Star, ShoppingBag, Lightning, Heart } from "@phosphor-icons/react";
 
 export function QuickViewModal({ product, onClose, onAddToCart, onBuyNow }) {
   const [size, setSize] = useState(product?.sizes_available?.[0] || "M");
@@ -59,7 +59,7 @@ export function QuickViewModal({ product, onClose, onAddToCart, onBuyNow }) {
                 {product.category} · {product.sub_category}
               </span>
               <span className="inline-flex items-center gap-0.5 text-[#1E7E34] font-bold">
-                {product.rating} <Star className="w-3 h-3 fill-current" />
+                {product.rating} <Star weight="fill" className="w-3 h-3" />
               </span>
             </div>
             <h3 className="font-editorial text-xl font-bold text-[#111111] mb-2">
@@ -127,7 +127,7 @@ export function QuickViewModal({ product, onClose, onAddToCart, onBuyNow }) {
               className="py-3 rounded-xl text-white text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"
               style={{ backgroundColor: "var(--brand-primary)" }}
             >
-              <Zap className="w-4 h-4" />
+              <Lightning weight="fill" className="w-4 h-4" />
               Buy Now
             </button>
           </div>
@@ -164,7 +164,7 @@ export function WishlistDrawer({
           >
             <div className="px-5 py-4 bg-white border-b border-black/10 flex items-center justify-between">
               <div className="flex items-center gap-2">
-                <Heart className="w-5 h-5 text-red-500 fill-red-500" />
+                <Heart weight="fill" className="w-5 h-5 text-red-500" />
                 <h3 className="font-editorial text-lg font-bold">
                   Wishlist ({items.length})
                 </h3>

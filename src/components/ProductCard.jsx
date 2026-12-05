@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Heart, Star, ShoppingBag, Zap } from "lucide-react";
+import { Heart, Star, ShoppingBag, Lightning } from "@phosphor-icons/react";
 
 export function ProductSkeleton() {
   return (
@@ -91,8 +91,9 @@ export default function ProductCard({
           aria-label="Toggle Wishlist"
         >
           <Heart
+            weight={isWishlisted ? "fill" : "regular"}
             className={`w-4 h-4 transition-colors ${
-              isWishlisted ? "fill-red-500 text-red-500" : "text-neutral-700"
+              isWishlisted ? "text-red-500" : "text-neutral-700"
             }`}
           />
         </button>
@@ -115,7 +116,7 @@ export default function ProductCard({
             </span>
             <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded bg-[#1E7E34]/10 text-[#1E7E34] text-[11px] font-bold tabular-nums">
               {product.rating.toFixed(1)}
-              <Star className="w-3 h-3 fill-current" />
+              <Star weight="fill" className="w-3 h-3" />
             </span>
           </div>
 
@@ -181,7 +182,7 @@ export default function ProductCard({
               className="flex items-center justify-center gap-1 py-2 px-2.5 rounded-lg text-white text-xs font-bold transition-opacity hover:opacity-90 disabled:opacity-40 cursor-pointer"
               style={{ backgroundColor: "var(--brand-primary)" }}
             >
-              <Zap className="w-3.5 h-3.5" />
+              <Lightning weight="fill" className="w-3.5 h-3.5" />
               Buy Now
             </button>
           </div>

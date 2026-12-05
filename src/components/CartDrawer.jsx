@@ -2,14 +2,14 @@ import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   X,
-  Trash2,
+  Trash,
   Plus,
   Minus,
   ShoppingBag,
-  MessageCircle,
-  CheckCircle2,
+  WhatsappLogo,
+  CheckCircle,
   ArrowLeft,
-} from "lucide-react";
+} from "@phosphor-icons/react";
 import brandConfig from "../config/brandConfig";
 import { submitOrderToSheet } from "../services/googleDb";
 
@@ -147,7 +147,7 @@ export default function CartDrawer({
               {step === "success" ? (
                 <div className="bg-white rounded-2xl border border-black/8 p-6 text-center space-y-4 my-6">
                   <div className="w-14 h-14 rounded-full bg-[#1E7E34]/15 text-[#1E7E34] flex items-center justify-center mx-auto">
-                    <CheckCircle2 className="w-8 h-8" />
+                    <CheckCircle weight="fill" className="w-8 h-8" />
                   </div>
                   <h4 className="font-editorial text-2xl font-bold text-[#111111]">
                     Thank You, {form.customer_name || "Shopper"}!
@@ -225,7 +225,7 @@ export default function CartDrawer({
                               }
                               className="text-neutral-400 hover:text-red-500 cursor-pointer"
                             >
-                              <Trash2 className="w-4 h-4" />
+                              <Trash className="w-4 h-4" />
                             </button>
                           </div>
                           <p className="text-xs text-neutral-500 mt-0.5">
@@ -394,7 +394,7 @@ export default function CartDrawer({
                       rel="noopener noreferrer"
                       className="w-full py-2.5 rounded-xl bg-[#1E7E34] text-white text-xs font-bold flex items-center justify-center gap-2"
                     >
-                      <MessageCircle className="w-4 h-4" />
+                      <WhatsappLogo weight="fill" className="w-4 h-4" />
                       Quick Order via WhatsApp
                     </a>
                   </div>

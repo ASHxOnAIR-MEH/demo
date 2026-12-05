@@ -1,17 +1,17 @@
 import React, { useState, useEffect, useRef } from "react";
 import {
-  Search,
+  MagnifyingGlass,
   Heart,
   ShoppingBag,
-  Sparkles,
+  Sparkle,
   Tag,
-  User,
-  Users,
+  TShirt,
+  Dress,
   Baby,
   X,
   ArrowRight,
-  Menu,
-} from "lucide-react";
+  List,
+} from "@phosphor-icons/react";
 import brandConfig from "../config/brandConfig";
 
 const QUICK_CATEGORIES = [
@@ -20,19 +20,19 @@ const QUICK_CATEGORIES = [
     label: "New Launch",
     sub: "Fresh Drops",
     badge: "NEW",
-    icon: Sparkles,
+    icon: Sparkle,
   },
   {
     id: "Men",
     label: "Men",
     sub: "Tees, Shirts, Polos, Jeans",
-    icon: User,
+    icon: TShirt,
   },
   {
     id: "Female",
     label: "Female",
     sub: "Dresses, Tops, Ethnic, Co-ords",
-    icon: Users,
+    icon: Dress,
   },
   {
     id: "Kids",
@@ -161,7 +161,7 @@ export default function Header({
                 className="lg:hidden p-2 -ml-2 rounded-lg hover:bg-black/5"
                 aria-label="Toggle Menu"
               >
-                {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+                {mobileMenuOpen ? <X className="w-5 h-5" /> : <List className="w-5 h-5" />}
               </button>
 
               <a
@@ -192,7 +192,7 @@ export default function Header({
             {/* Center: Flipkart-Style Search Bar with Live Autocomplete */}
             <div ref={searchRef} className="relative flex-1 max-w-xl">
               <div className="relative flex items-center">
-                <Search className="w-4 h-4 text-neutral-400 absolute left-3.5 pointer-events-none" />
+                <MagnifyingGlass className="w-4 h-4 text-neutral-400 absolute left-3.5 pointer-events-none" />
                 <input
                   type="text"
                   value={searchQuery}

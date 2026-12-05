@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { X, Sparkles, Send, CheckCircle2 } from "lucide-react";
+import { X, Storefront, PaperPlaneTilt, CheckCircle } from "@phosphor-icons/react";
 import brandConfig from "../config/brandConfig";
 import { submitWebsiteInquiry } from "../services/googleDb";
 
@@ -49,7 +49,7 @@ export default function PitchModal({ isOpen, onOpen, onClose }) {
         className="fixed bottom-5 right-5 z-40 flex items-center gap-2 px-4 py-3 rounded-full text-white text-xs sm:text-sm font-bold shadow-xl border border-white/20 transition-transform hover:scale-105 cursor-pointer"
         style={{ backgroundColor: "var(--brand-dark)" }}
       >
-        <Sparkles className="w-4 h-4 text-[#F3D19E]" />
+        <Storefront className="w-4 h-4 text-[#F3D19E]" />
         <span>{brandConfig.demoPitch.badgeText}</span>
       </button>
 
@@ -94,7 +94,7 @@ export default function PitchModal({ isOpen, onOpen, onClose }) {
               <div className="p-6 max-h-[80vh] overflow-y-auto">
                 {submitted ? (
                   <div className="text-center py-6 space-y-4">
-                    <CheckCircle2 className="w-12 h-12 text-[#1E7E34] mx-auto" />
+                    <CheckCircle weight="fill" className="w-12 h-12 text-[#1E7E34] mx-auto" />
                     <h4 className="font-editorial text-2xl font-bold text-[#111111]">
                       Inquiry Received!
                     </h4>
@@ -223,7 +223,7 @@ export default function PitchModal({ isOpen, onOpen, onClose }) {
                       className="w-full mt-2 py-3.5 rounded-xl text-white text-sm font-bold flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60"
                       style={{ backgroundColor: "var(--brand-primary)" }}
                     >
-                      <Send className="w-4 h-4" />
+                      <PaperPlaneTilt className="w-4 h-4" />
                       {submitting
                         ? "Submitting..."
                         : "Request Custom Store on WhatsApp"}

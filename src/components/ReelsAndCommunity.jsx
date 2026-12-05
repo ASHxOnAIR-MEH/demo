@@ -2,13 +2,13 @@ import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Play,
-  Share2,
-  Zap,
-  MessageCircle,
-  ChevronDown,
-  CheckCircle2,
-  Sparkles,
-} from "lucide-react";
+  ShareNetwork,
+  Lightning,
+  WhatsappLogo,
+  CaretDown,
+  CheckCircle,
+  CrownSimple,
+} from "@phosphor-icons/react";
 import brandConfig from "../config/brandConfig";
 import { CUSTOMER_REVIEWS, FAQ_ITEMS } from "../data/seedData";
 
@@ -73,7 +73,7 @@ export default function ReelsAndCommunity({ reels, products, onBuyNow }) {
                   {/* Top Controls */}
                   <div className="absolute top-3 left-3 right-3 flex items-center justify-between">
                     <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/50 backdrop-blur-xs text-[11px] font-semibold">
-                      <Play className="w-3 h-3 fill-current" />
+                      <Play weight="fill" className="w-3 h-3" />
                       Reel
                     </span>
                     <button
@@ -81,14 +81,14 @@ export default function ReelsAndCommunity({ reels, products, onBuyNow }) {
                       className="w-8 h-8 rounded-full bg-black/50 backdrop-blur-xs flex items-center justify-center hover:bg-black/80 transition-colors cursor-pointer"
                       title="Share on WhatsApp"
                     >
-                      <Share2 className="w-3.5 h-3.5" />
+                      <ShareNetwork className="w-3.5 h-3.5" />
                     </button>
                   </div>
 
                   {/* Center Play Pulse */}
                   <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
                     <div className="w-12 h-12 rounded-full bg-white/20 backdrop-blur-xs flex items-center justify-center border border-white/30">
-                      <Play className="w-5 h-5 fill-white text-white ml-0.5" />
+                      <Play weight="fill" className="w-5 h-5 text-white ml-0.5" />
                     </div>
                   </div>
 
@@ -122,7 +122,7 @@ export default function ReelsAndCommunity({ reels, products, onBuyNow }) {
                           className="shrink-0 inline-flex items-center gap-1 px-3 py-2 rounded-lg text-xs font-bold text-white cursor-pointer"
                           style={{ backgroundColor: "var(--brand-primary)" }}
                         >
-                          <Zap className="w-3.5 h-3.5" />
+                          <Lightning weight="fill" className="w-3.5 h-3.5" />
                           Buy Now
                         </button>
                       </div>
@@ -197,7 +197,7 @@ export default function ReelsAndCommunity({ reels, products, onBuyNow }) {
         >
           <div className="text-center lg:text-left">
             <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#F3D19E] mb-1">
-              <Sparkles className="w-3.5 h-3.5" />
+              <CrownSimple weight="fill" className="w-3.5 h-3.5" />
               WhatsApp VIP Club
             </div>
             <h3 className="font-editorial text-xl sm:text-2xl font-bold">
@@ -210,7 +210,7 @@ export default function ReelsAndCommunity({ reels, products, onBuyNow }) {
 
           {vipJoined ? (
             <div className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#1E7E34] text-white text-sm font-semibold">
-              <CheckCircle2 className="w-4 h-4" />
+              <CheckCircle weight="fill" className="w-4 h-4" />
               You're on the VIP WhatsApp Drop List!
             </div>
           ) : (
@@ -266,7 +266,7 @@ export default function ReelsAndCommunity({ reels, products, onBuyNow }) {
                     className="w-full px-5 py-4 flex items-center justify-between text-left font-semibold text-sm sm:text-base text-[#111111] cursor-pointer"
                   >
                     <span>{item.q}</span>
-                    <ChevronDown
+                    <CaretDown
                       className={`w-4 h-4 shrink-0 transition-transform duration-200 ${
                         isOpen ? "rotate-180" : ""
                       }`}
@@ -301,7 +301,7 @@ export default function ReelsAndCommunity({ reels, products, onBuyNow }) {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#1E7E34] text-white text-sm font-bold hover:opacity-95 transition-opacity"
             >
-              <MessageCircle className="w-4 h-4" />
+              <WhatsappLogo weight="fill" className="w-4 h-4" />
               Chat on WhatsApp ({brandConfig.contact.phoneDisplay})
             </a>
           </div>
